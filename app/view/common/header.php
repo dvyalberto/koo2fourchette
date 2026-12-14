@@ -34,7 +34,9 @@
 
  
         <div class="logo">
-            <img src="img/koo_2_fourchette.png" alt="Logo KOO2 Fourchette" class="koo_2_fourchette">
+            <a href="http://localhost/koo2fourchette/">
+                <img src="img/koo_2_fourchette.png" alt="Logo KOO2 Fourchette" class="koo_2_fourchette">
+            </a>
             <h1>miam miam, gloup gloup, laps laps</h1>
         </div>
 
@@ -60,7 +62,7 @@
 
     <nav>
         <ul>
-            <li><a href="view/common/recette.php">RECETTES</a></li>
+            <li><a href="/koo2fourchette/index.php?page=recette">RECETTES</a></li>            
             <li><a href="view/common/menu.php">MENUS</a></li>
             <li><a href="view/common/desserts.php">DESSERTS</a></li>
             <li><a href="view/common/minceur.php">MINCEUR</a></li>
