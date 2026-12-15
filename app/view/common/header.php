@@ -6,8 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KOO2 Fourchette</title>
-<link rel="stylesheet" href="/koo2fourchette/css/style.css"></head>
-
+<link rel="stylesheet" href="/koo2fourchette/public/css/style.css">git status
 <body>
 
 <header>
