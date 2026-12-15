@@ -6,8 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>KOO2 Fourchette</title>
-<link rel="stylesheet" href="/koo2fourchette/public/css/style.css">git status
-<body>
+<link rel="stylesheet" href="/koo2fourchette/public/css/style.css">
+</head><body>
 
 <header>
 
@@ -59,16 +59,7 @@
 </div>
 
 
-    <nav>
-        <ul>
-            <li><a href="/koo2fourchette/index.php?page=recette">RECETTES</a></li>            
-            <li><a href="view/common/menu.php">MENUS</a></li>
-            <li><a href="view/common/desserts.php">DESSERTS</a></li>
-            <li><a href="view/common/minceur.php">MINCEUR</a></li>
-            <li><a href="view/common/atelier.php">ATELIER</a></li>
-            <li><a href="view/common/contact.php">CONTACT</a></li>
-        </ul>
-    </nav>
+   <?php require_once __DIR__ . '/navbar.php'; ?>
 
 </header>
 
