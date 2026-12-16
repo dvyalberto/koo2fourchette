@@ -3,7 +3,7 @@
 
 function getRecettes(PDO $pdo): array
 {
-    $sql = "SELECT idRecette, titre, difficulte, prix
+    $sql = "SELECT idRecette, titre, difficulte, prix, image
             FROM recettes
             ORDER BY titre ASC";
 
