@@ -11,3 +11,16 @@ function getRecettes(PDO $pdo): array
 
     return $stmt->fetchAll();
 }
+function getRecetteById(PDO $pdo, int $id): array|false
+{
+    $sql = "SELECT recettes.*, categories.nomCategorie
+            FROM recettes
+            INNER JOIN categories
+            ON recettes.categorie = categories.idCategorie
+            WHERE recettes.idRecette = :id";
+
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute(['id' => $id]);
+
+    return $stmt->fetch();
+}
