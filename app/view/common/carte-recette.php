@@ -1,18 +1,23 @@
-<article class="carte-recette-dynamique">
-    <img
-        class="image-recette"
-    src="/koo2fourchette/img/<?= htmlspecialchars($recette['image'], ENT_QUOTES, 'UTF-8') ?>"
-        alt="<?= htmlspecialchars($recette['titre'], ENT_QUOTES, 'UTF-8') ?>"
-    >
+<a href="index.php?page=recette&id=<?= $recette['idRecette'] ?>">
 
-    <div class="infos-recette">
+    <article class="carte-recette-dynamique">
 
-        <h3><?= htmlspecialchars($recette['titre'], ENT_QUOTES, 'UTF-8') ?></h3>
+        <img
+            class="image-recette"
+            src="/koo2fourchette/img/<?= htmlspecialchars($recette['image']) ?>"
+            alt="<?= htmlspecialchars($recette['titre']) ?>"
+        >
 
-        <p>Difficulté : <?= htmlspecialchars($recette['difficulte'], ENT_QUOTES, 'UTF-8') ?></p>
+        <div class="infos-recette">
 
-        <p>Prix : <?= htmlspecialchars($recette['prix'], ENT_QUOTES, 'UTF-8') ?> €</p>
+            <h3><?= htmlspecialchars($recette['titre']) ?></h3>
 
-    </div>
+            <p>Difficulté : <?= htmlspecialchars($recette['difficulte']) ?></p>
 
-</article>
+            <p>Prix : <?= htmlspecialchars($recette['prix']) ?> €</p>
+
+        </div>
+
+    </article>
+
+</a>
